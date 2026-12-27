@@ -1,11 +1,19 @@
 What Is HTML
 ------------
 - HTML stands for "HyperText Markup Language"
-    - It defines the content & structure of a website 
+    - Defines the content & structure of a website
 
-    - The "HyperText" part refers to
-        - The pieces of text that can be linked to other documents w/in a website
+    - The word "hypertext" refers to the pieces of text w/c
+        - Can link (hyperlink) to other (HTML) documents w/in a website
+        - The foundation of how a HTML website works
 
-    - The "Markup Language" part refers to
-        - The HTML tags that is used on "marking up" a document (i.e. web page)
+    - The word "markup language" refers to the HTML tags
+        - To "mark up" the content of a HTML document
+        
+        - Inspired from an editor's review of a manuscript
+            - Uses symbols that "marks" the content
 
+            - To convey on what needed to be done 
+                - e.g. bold text, italicize text, strike out text, etc.
+    
+    - NOTE: This course focuses on the essential HTML tags
