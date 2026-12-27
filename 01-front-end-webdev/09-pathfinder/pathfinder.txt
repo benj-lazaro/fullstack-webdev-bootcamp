@@ -1,7 +1,7 @@
 Pathfinder
 ----------
-- Tailored path finder expereince
-    - Plase pick the statement that best describes you
+- Tailored path finder experience
+    - Please pick the statement that best describes you
 
     - Zero Experience
         - I am a complete beginner to programming
